@@ -1,0 +1,30 @@
+import { test, expect } from '@playwright/test';
+
+test('Auto generated login code', async ({ page }) => {
+  await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
+  await page.getByRole('textbox', { name: 'Username' }).click();
+  await page.getByRole('textbox', { name: 'Username' }).fill('admin');
+  await page.getByRole('textbox', { name: 'Username' }).press('ArrowLeft');
+  await page.getByRole('textbox', { name: 'Username' }).press('ArrowLeft');
+  await page.getByRole('textbox', { name: 'Username' }).press('ArrowLeft');
+  await page.getByRole('textbox', { name: 'Username' }).press('ArrowLeft');
+  await page.getByRole('textbox', { name: 'Username' }).fill('Admin');
+  await page.getByRole('textbox', { name: 'Password' }).click();
+  await page.getByRole('textbox', { name: 'Password' }).fill('admin123');
+  await page.getByRole('button', { name: 'Login' }).click();
+  await page.getByRole('link', { name: 'My Info' }).click();
+  await page.getByRole('link', { name: 'Contact Details' }).click();
+  await page.getByRole('link', { name: 'Job' }).click();
+  await page.locator('div').filter({ hasText: 'John SmithPersonal' }).nth(3).click();
+  await page.locator('body').press('ArrowDown');
+  await page.locator('body').press('ArrowDown');
+  await page.locator('body').press('ArrowDown');
+  await page.locator('body').press('ArrowDown');
+  await page.locator('body').press('ArrowDown');
+  await page.getByRole('link', { name: 'Memberships' }).click();
+  await page.getByRole('link', { name: 'Dashboard' }).click();
+  await page.getByRole('listitem').filter({ hasText: 'John Smith' }).locator('i').click();
+  await page.getByRole('menuitem', { name: 'Logout' }).click();
+  await page.locator('div').nth(4).click();
+  await page.getByRole('textbox', { name: 'Username' }).click();
+});

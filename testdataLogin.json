@@ -1,0 +1,24 @@
+[
+    {
+    "user":1,
+    "username":"admin@email.com",
+    "password":"admin@123"
+
+    },
+
+    {
+    "user":2,
+    "username":"test449@email.com",
+    "password":"P@sswor1d"
+
+    },
+
+    {
+    "user":3,
+    "username":"test428@email.com",
+    "password":"P@sswor1d"
+
+    }
+
+
+]
